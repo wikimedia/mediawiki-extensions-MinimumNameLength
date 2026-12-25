@@ -1,0 +1,9 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"minimumnamelength-desc": "ورتݨ آلا ناں دی گھٹ توں گھٹ لمبائی لاگو کرݨ ݙیندا ہے",
+	"minimumnamelength-error": "تہاݙا ورتن آلا ناں ٻہوں چھوٹا ہے۔ گھٹ توں گھٹ لوڑ لمبائی {{PLURAL:$1|ہک حرف|$1 حرف}} ہے۔"
+}
